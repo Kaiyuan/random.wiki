@@ -8,7 +8,7 @@
 http://roll.ecga.me/?min=1&max=10&length=2&go=true
 ```
 
-`min=1` 是最小值
-`max=10` 是最大值
-`length=2` 是生成随机数的个数
-`go=true` 是设置是否立即生成随机数
+`min=1` 是最小值 <br>
+`max=10` 是最大值<br>
+`length=2` 是生成随机数的个数<br>
+`go=true` 是设置是否立即生成随机数<br>
